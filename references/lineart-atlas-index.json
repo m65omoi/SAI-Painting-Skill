@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "source_summary": {
+    "corpus_name": "人体线稿 (Figure, Pose, Hand & Multi-Angle Lineart Corpus)",
+    "total_images": 3086,
+    "subcollections": 47,
+    "measured_stroke_guide_px_per_1000h": {
+      "closeup_hands": { "median": 3.23, "thin_p25": 2.32, "thick_p90": 3.94, "ratio": 1.70 },
+      "action_locomotion": { "median": 2.16, "thin_p25": 1.55, "thick_p90": 2.62, "ratio": 1.70 },
+      "action_combat": { "median": 2.16, "thin_p25": 1.55, "thick_p90": 3.23, "ratio": 2.09 },
+      "action_melee_weapon": { "median": 2.16, "thin_p25": 2.16, "thick_p90": 3.09, "ratio": 1.43 },
+      "action_firearms": { "median": 1.55, "thin_p25": 1.08, "thick_p90": 2.16, "ratio": 2.00 },
+      "urban_clothed_manga": { "median": 1.53, "thin_p25": 1.50, "thick_p90": 2.14, "ratio": 1.43 },
+      "figure_gesture_sketches": { "median": 1.19, "thin_p25": 1.19, "thick_p90": 2.38, "ratio": 2.00 },
+      "turntable_multi_angle": { "median": 1.56, "thin_p25": 1.36, "thick_p90": 2.21, "ratio": 1.62 }
+    }
+  },
+  "turntable_38_angle_spec": {
+    "description": "Standard 38-view turntable numbering used across the 1,378 multi-angle perspective references.",
+    "bands": {
+      "eye": { "elevation_deg": 0, "indices": [1, 12], "step_deg": 30, "notes": "1=front(0), 4=right(90), 7=back(180), 10=left(270)" },
+      "high": { "elevation_deg": 30, "indices": [13, 24], "step_deg": 30, "notes": "13=high-front(0), 19=high-back(180); downward wrap curves" },
+      "low": { "elevation_deg": -30, "indices": [25, 36], "step_deg": 30, "notes": "25=low-front(0), 31=low-back(180); upward wrap curves + ground plane" },
+      "top": { "elevation_deg": 90, "indices": [37, 37], "step_deg": 0, "notes": "Zenith bird's-eye top-down" },
+      "bottom": { "elevation_deg": -90, "indices": [38, 38], "step_deg": 0, "notes": "Nadir worm's-eye bottom-up through floor plane" }
+    }
+  },
+  "categories": [
+    {
+      "id": "hands_daily",
+      "group": "hands",
+      "tags": ["hands", "grip", "daily", "cup", "phone", "glasses", "open", "holding"],
+      "rel_dir": "手部线稿全集/cw703 240张生活中的手部持物动作姿态线稿",
+      "count": 241,
+      "median_size": [1181, 1181],
+      "style": "clean_bw_lineart",
+      "recommended_stroke_px_per_1000": 3.2
+    },
+    {
+      "id": "hands_couple",
+      "group": "hands",
+      "tags": ["hands", "couple", "paired", "clasp", "interlaced", "touch", "romantic"],
+      "rel_dir": "手部线稿全集/cw704 情侣恋爱中的手部动作姿态线稿集",
+      "count": 181,
+      "median_size": [1181, 1181],
+      "style": "clean_bw_lineart",
+      "recommended_stroke_px_per_1000": 3.2
+    },
+    {
+      "id": "hands_work",
+      "group": "hands",
+      "tags": ["hands", "work", "study", "pen", "writing", "keyboard", "tool", "paper"],
+      "rel_dir": "手部线稿全集/cw700 132张学习工作劳动中的手部持物动作线稿",
+      "count": 132,
+      "median_size": [1181, 1181],
+      "style": "clean_bw_lineart",
+      "recommended_stroke_px_per_1000": 3.2
+    },
+    {
+      "id": "hands_combat",
+      "group": "hands",
+      "tags": ["hands", "combat", "fist", "sword", "weapon", "bat", "grip", "boxing"],
+      "rel_dir": "手部线稿全集/cw702 120张打斗械斗中的手部动作姿势线稿",
+      "count": 120,
+      "median_size": [1181, 1181],
+      "style": "clean_bw_lineart",
+      "recommended_stroke_px_per_1000": 3.2
+    },
+    {
+      "id": "hands_leisure",
+      "group": "hands",
+      "tags": ["hands", "leisure", "hobby", "jar", "dice", "phone", "gesture"],
+      "rel_dir": "手部线稿全集/cw701 116张娱乐休闲中的手部持物动作线稿集",
+      "count": 116,
+      "median_size": [1181, 1181],
+      "style": "clean_bw_lineart",
+      "recommended_stroke_px_per_1000": 3.2
+    },
+    {
+      "id": "locomotion",
+      "group": "action",
+      "tags": ["pose", "body", "run", "jump", "walk", "crouch", "stairs", "foreshortening", "locomotion"],
+      "rel_dir": "跑-跳-走-蹲人体动作姿态线稿",
+      "count": 174,
+      "median_size": [1772, 1772],
+      "style": "clean_bw_mannequin",
+      "recommended_stroke_px_per_1000": 2.2
+    },
+    {
+      "id": "combat_unarmed",
+      "group": "action",
+      "tags": ["pose", "body", "combat", "fight", "punch", "kick", "martial", "sparring", "foreshortening"],
+      "rel_dir": "cw706 177张人体打斗格斗对打动作姿势线稿集",
+      "count": 177,
+      "median_size": [1772, 1772],
+      "style": "clean_bw_mannequin",
+      "recommended_stroke_px_per_1000": 2.2
+    },
+    {
+      "id": "combat_melee",
+      "group": "action",
+      "tags": ["pose", "body", "weapon", "sword", "bat", "bow", "staff", "melee", "slash"],
+      "rel_dir": "cw707 漫画人体持各式武器打斗械斗动作姿态线稿",
+      "count": 94,
+      "median_size": [1772, 1772],
+      "style": "clean_bw_mannequin",
+      "recommended_stroke_px_per_1000": 2.2
+    },
+    {
+      "id": "combat_firearms",
+      "group": "action",
+      "tags": ["pose", "body", "gun", "pistol", "rifle", "sniper", "shotgun", "aim", "firearms"],
+      "rel_dir": "cw708 人体手持枪械打斗动作姿态线稿",
+      "count": 51,
+      "median_size": [1772, 1772],
+      "style": "clean_bw_mannequin",
+      "recommended_stroke_px_per_1000": 1.6
+    },
+    {
+      "id": "urban_manga",
+      "group": "character",
+      "tags": ["character", "clothed", "urban", "modern", "manga", "anime", "standing", "sitting", "folds"],
+      "rel_dir": "cs283 240张现代都市风格漫画人物线稿",
+      "count": 240,
+      "median_size": [1750, 2942],
+      "style": "clothed_manga_lineart",
+      "recommended_stroke_px_per_1000": 1.5
+    },
+    {
+      "id": "figure_structure",
+      "group": "anatomy",
+      "tags": ["anatomy", "figure", "gesture", "sketch", "female", "structure", "study"],
+      "rel_dir": "cw556 130张手绘【nv子rt结构】动作姿态线稿手稿集",
+      "count": 131,
+      "median_size": [1500, 1414],
+      "style": "gesture_sketch",
+      "recommended_stroke_px_per_1000": 1.4
+    },
+    {
+      "id": "moe_illustrations",
+      "group": "character",
+      "tags": ["anime", "moe", "girl", "color_reference", "illustration", "sketch"],
+      "rel_dir": "xy1 94张手绘漫画萌女妹子线描铅笔稿彩稿",
+      "count": 51,
+      "median_size": [1000, 1244],
+      "style": "mixed_color_and_sketch",
+      "recommended_stroke_px_per_1000": 1.5
+    },
+    {
+      "id": "turntable_interaction_a",
+      "group": "turntable",
+      "tags": ["turntable", "38angle", "perspective", "two_figure", "interaction", "high_angle", "low_angle"],
+      "rel_dir": "915张人体多角度透视图/マンガ家と作る ポーズ集　ラブシーンデッサン集",
+      "count": 460,
+      "median_size": [900, 1074],
+      "style": "clean_bw_turntable_38",
+      "turntable_38": true,
+      "subcodes": ["hr", "hs", "hz", "kh1", "kh2", "kj", "sj1", "sj2", "tr", "ts", "tz1", "tz2", "tz3"],
+      "recommended_stroke_px_per_1000": 1.6
+    },
+    {
+      "id": "turntable_interaction_b",
+      "group": "turntable",
+      "tags": ["turntable", "38angle", "perspective", "two_figure", "interaction", "high_angle", "low_angle"],
+      "rel_dir": "915张人体多角度透视图/マンガ家と作る ポーズ集　ラブシーンデッサン集 2",
+      "count": 456,
+      "median_size": [900, 1074],
+      "style": "clean_bw_turntable_38",
+      "turntable_38": true,
+      "subcodes": ["hd", "hm", "hy1", "hy2", "hy3", "hy4", "hy5", "kk", "ob", "pd", "tb", "un"],
+      "recommended_stroke_px_per_1000": 1.6
+    },
+    {
+      "id": "turntable_embrace",
+      "group": "turntable",
+      "tags": ["turntable", "38angle", "perspective", "two_figure", "embrace", "kiss", "closeup"],
+      "rel_dir": "cw543 460张各式漫画人体动作亲吻姿态多角度透视线稿集/cw543 460张各式漫画人体动作亲吻姿态多角度透视线稿集/吻マンガ家と作る ポーズ集　キスシーンデッサン集",
+      "count": 462,
+      "median_size": [1681, 1500],
+      "style": "clean_bw_turntable_38",
+      "turntable_38": true,
+      "subcodes": ["ck", "dk", "dtk", "gk", "lk1", "lk2", "nk", "sk", "vk", "zk"],
+      "recommended_stroke_px_per_1000": 1.5
+    }
+  ]
+}

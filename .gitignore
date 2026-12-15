@@ -1,0 +1,12 @@
+# Local large reference image datasets (not tracked in git)
+20000张高清线稿/
+*.sai
+*.sai2
+*.psd
+*.psb
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
