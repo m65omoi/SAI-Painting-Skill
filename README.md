@@ -1,5 +1,7 @@
 # SAI Painting Skill (`sai-painting`)
 
+**English** · [简体中文](README.zh-CN.md)
+
 An agent skill for PaintTool SAI / SAI 2 style digital painting workflows powered by the local [`sumi`](https://github.com/congyuemao/sumi) MCP server (`sumi-mcp.exe`).
 
 ## What This Skill Teaches an AI Agent
